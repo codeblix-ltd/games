@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.add('js')</script>
+<script>if (location.protocol === 'http:' && location.hostname === 'games.codeblix.com') location.replace('https:' + location.href.slice(5)); document.documentElement.classList.add('js')</script>
 </head>
 <body>
   <header class="hero" id="top">
@@ -451,7 +451,7 @@
       </div>
     </section>
 
-    <section class="contact" id="contact">
+    <!--email_off--><section class="contact" id="contact">
       <div data-reveal><h2>Ask about a game</h2><p>Would you like to see one of these games in motion, or know how it was made? Write to us and say which one.</p></div>
       <img src="img/say-cheese-1-s.webp" alt="The duck from Say Cheese! waiting to be photographed" width="560" height="315" loading="lazy" data-reveal style="--i:1">
       <ul class="ways" data-reveal style="--i:2"><li><a class="link-plain" href="mailto:choolun@codeblix.com?subject=Your%20game%20portfolio">choolun@codeblix.com</a></li><li><a class="link-plain" href="https://codeblix.com">codeblix.com</a></li><li><a class="link-plain" href="https://codeblix.itch.io">codeblix.itch.io</a></li></ul>
@@ -464,7 +464,7 @@
     <div class="t c"><p>Page updated 31 December 2026</p></div>
     <div class="t d"><img src="img/codeblix-white.png" alt="Codeblix" width="572" height="140" loading="lazy"></div>
     <a class="t e" href="mailto:choolun@codeblix.com?subject=Your%20game%20portfolio"><span>Write to us</span><svg viewBox="0 0 48 48" width="72" height="72" aria-hidden="true"><path d="M10 38 38 10M14 10h24v24" fill="none" stroke="currentColor" stroke-width="4"/></svg></a>
-  </footer>
+  </footer><!--/email_off-->
 
   <dialog class="look" aria-label="Larger picture"><div class="big"></div><p class="cap"></p><div class="keys"><button type="button" data-go="-1">Previous</button><button type="button" data-go="1">Next</button><button type="button" data-go="0">Close</button></div></dialog>
   <script src="app.js" defer></script>
