@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="brand" x1="10" y1="5" x2="118" y2="123" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B61FF"/>
+      <stop offset="1" stop-color="#2E37EA"/>
+    </linearGradient>
+    <linearGradient id="brand-light" x1="30" y1="20" x2="100" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A894FF"/>
+      <stop offset="1" stop-color="#5C63FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer diamond -->
+  <rect x="12" y="52" width="104" height="104" rx="12" transform="rotate(-45 64 104)" fill="url(#brand)"/>
+  <!-- Inner diamond -->
+  <rect x="32" y="72" width="64" height="64" rx="8" transform="rotate(-45 64 104)" fill="url(#brand-light)" opacity=".85"/>
+  <!-- Crossing lines (the C/X motif) -->
+  <path d="M58 68 38 88M76 68 96 88M52 96 76 72M88 81 104 97" stroke="white" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+</svg>
